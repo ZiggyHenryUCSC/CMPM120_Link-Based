@@ -1,0 +1,53 @@
+{
+    "Title": "Cadenza",
+    "Credits": "Created by Ziggy Henry (zchenry@ucsc.edu).",
+    "InitialLocation": "Living",
+    "Locations": {
+        "Living": {
+            "Body": "HI im living room",
+            "Choices": [
+                {
+                    "Text": "Stairway",
+                    "Target": "Stairway"
+                },
+                {
+                    "Text": "Library",
+                    "Target": "Library"
+                },
+                {
+                    "Text": "Courtyard",
+                    "Target": "Courtyard"
+                },
+                {
+                    "Text": "Door",
+                    "Target": "Door"
+                }                
+            ]
+        },
+        "Stairway": {
+            "Body": "These people lost their physical forms long ago. A dim light illuminates them just enough to their shadows.",
+            "Choices": [
+                {
+                    "Text": "Tavern",
+                    "Target": "Living"
+                },
+                {
+                    "Text": "This place holds no cure",
+                    "Target": "Living"
+                }
+            ]
+        },
+        "Tavern": {
+            "Body": "'The dragon destroyed our orphanage yesterday. I've given up on surviving city at this point. All I have are my prayers' - said the bartender. I won't be welcome here.",
+            "Choices": [
+                {
+                    "Text": "Leave",
+                    "Target": "City"
+                }
+            ]
+        },
+        "Sea": {
+            "Body": "'My love, I have searched the farthest wastelands and found no cure.' - Says I<br>'You are so noble but I suppose there is not a cure. I must learn to live this way.' - Says she<br>'But you destroyed an orphanage yesterday!!'<br>'Boo hoo, I don't really care. All I need is my love for you.'"
+        }
+    }
+}
