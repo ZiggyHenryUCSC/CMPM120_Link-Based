@@ -14,7 +14,7 @@ class Engine {
         this.actionsContainer = document.body.appendChild(document.createElement("div"));
 
         //me
-        this.musicalKey = "G minor. ";
+        this.musicalKey = "G Minor. ";
 
         fetch(storyDataUrl).then(
             (response) => response.json()

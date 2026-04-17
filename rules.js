@@ -1,7 +1,7 @@
 class Start extends Scene {
     create() {
         this.engine.setTitle(this.engine.storyData.Title); // TODO: replace this text using this.engine.storyData to find the story title
-        this.engine.addChoice("Begin the story");
+        this.engine.addChoice("Hello");
     }
 
     handleChoice() {
@@ -32,8 +32,17 @@ class Location extends Scene {
             if (choice.Type == "Piano") {
                 sceneClass = Piano;
             }
-            else if (choice.Type == "Key Change") {
+            
+            if (choice.musicalKey) {
                 this.engine.musicalKey = choice.musicalKey;
+            }
+
+            if (choice.requiredKey) {
+                if (this.engine.musicalKey != choice.requiredKey) { //if in wrong key, go to the page that says you failed
+                    this.engine.gotoScene(sceneClass, choice.Lockout);
+
+                    return;
+                }
             }
 
             this.engine.gotoScene(sceneClass, choice.Target);

@@ -8,15 +8,13 @@
             "Choices": [
                 {
                     "Text": "Bedroom",
-                    "Target": "Bedroom"
+                    "Target": "Bedroom",
+                    "requiredKey": "E♭ Major.",
+                    "Lockout": "Lockout"
                 },
                 {
                     "Text": "Library",
                     "Target": "Library"
-                },
-                {
-                    "Text": "Courtyard",
-                    "Target": "Courtyard"
                 },
                 {
                     "Text": "Door",
@@ -37,6 +35,15 @@
                 }
             ]
         },
+        "Lockout": {
+            "Body": "A note on the door reads: \"Will only open in the key of <u>E♭ Major</u>, trust me on this.\"",
+            "Choices": [
+                {
+                    "Text": "Back",
+                    "Target": "Living"
+                }
+            ]
+        },
         "Library": {
             "Body": "Library",
             "Choices": [
@@ -54,21 +61,13 @@
                 }
             ]
         },
-        "Courtyard": {
-            "Body": "Court",
-            "Choices": [
-                {
-                    "Text": "Living Room",
-                    "Target": "Living"
-                }
-            ]
-        },
         "Door": {
             "Body": "Door",
             "Choices": [
                 {
                     "Text": "Living Room",
-                    "Target": "Living"
+                    "Target": "Living",
+                    "musicalKey": "D Minor. "
                 }
             ]
         },
@@ -81,8 +80,7 @@
                 {
                     "Text": "Back",
                     "Target": "Library",
-                    "Type": "Key Change",
-                    "musicalKey": "D major. "
+                    "musicalKey": "E♭ Major."
                 }
             ]
         },
