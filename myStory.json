@@ -7,8 +7,8 @@
             "Body": "HI im living room",
             "Choices": [
                 {
-                    "Text": "Stairway",
-                    "Target": "Stairway"
+                    "Text": "Bedroom",
+                    "Target": "Bedroom"
                 },
                 {
                     "Text": "Library",
@@ -24,30 +24,90 @@
                 }                
             ]
         },
-        "Stairway": {
-            "Body": "These people lost their physical forms long ago. A dim light illuminates them just enough to their shadows.",
+        "Bedroom": {
+            "Body": "Beddy",
             "Choices": [
                 {
-                    "Text": "Tavern",
+                    "Text": "Living Room",
                     "Target": "Living"
                 },
                 {
-                    "Text": "This place holds no cure",
+                    "Text": "Sleep",
+                    "Target": "Dream"
+                }
+            ]
+        },
+        "Library": {
+            "Body": "Library",
+            "Choices": [
+                {
+                    "Text": "Living Room",
+                    "Target": "Living"
+                },
+                {
+                    "Text": "Photo",
+                    "Target": "Photo"
+                },
+                {
+                    "Text": "Study",
+                    "Target": "Study"
+                }
+            ]
+        },
+        "Courtyard": {
+            "Body": "Court",
+            "Choices": [
+                {
+                    "Text": "Living Room",
                     "Target": "Living"
                 }
             ]
         },
-        "Tavern": {
-            "Body": "'The dragon destroyed our orphanage yesterday. I've given up on surviving city at this point. All I have are my prayers' - said the bartender. I won't be welcome here.",
+        "Door": {
+            "Body": "Door",
             "Choices": [
                 {
-                    "Text": "Leave",
-                    "Target": "City"
+                    "Text": "Living Room",
+                    "Target": "Living"
                 }
             ]
         },
-        "Sea": {
-            "Body": "'My love, I have searched the farthest wastelands and found no cure.' - Says I<br>'You are so noble but I suppose there is not a cure. I must learn to live this way.' - Says she<br>'But you destroyed an orphanage yesterday!!'<br>'Boo hoo, I don't really care. All I need is my love for you.'"
+        "Dream": {
+            "Body": "Zzzzzzzzzzz"
+        },
+        "Photo": {
+            "Body": "picture",
+            "Choices": [
+                {
+                    "Text": "Back",
+                    "Target": "Library",
+                    "Type": "Key Change",
+                    "musicalKey": "D major. "
+                }
+            ]
+        },
+        "Study": {
+            "Body": "Studying",
+            "Choices": [
+                {
+                    "Text": "Library",
+                    "Target": "Library"
+                },
+                {
+                    "Text": "Piano",
+                    "Target": "Piano",
+                    "Type" : "Piano"
+                }
+            ]
+        },
+        "Piano": {
+            "Body": "Is it...<em>PLUNK!!!</em>... no no not that.. here we are, we're in the wonderful key of ",
+            "Choices": [
+                {
+                    "Text": "Back",
+                    "Target": "Study"
+                }
+            ]
         }
     }
 }

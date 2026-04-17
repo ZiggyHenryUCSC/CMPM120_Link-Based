@@ -27,7 +27,16 @@ class Location extends Scene {
     handleChoice(choice) {
         if(choice) {
             this.engine.show("&gt; "+choice.Text);
-            this.engine.gotoScene(Location, choice.Target);
+
+            let sceneClass = Location;
+            if (choice.Type == "Piano") {
+                sceneClass = Piano;
+            }
+            else if (choice.Type == "Key Change") {
+                this.engine.musicalKey = choice.musicalKey;
+            }
+
+            this.engine.gotoScene(sceneClass, choice.Target);
         } else {
             this.engine.gotoScene(End);
         }
@@ -38,6 +47,22 @@ class End extends Scene {
     create() {
         this.engine.show("<hr>");
         this.engine.show(this.engine.storyData.Credits);
+    }
+}
+
+//me!!!!
+class Piano extends Location {
+    create(key) {
+        let str = this.engine.storyData.Locations[key].Body;
+
+        if (str.slice(str.length - 4) == '</u>') //if string ends in an underline (key)
+            str = str.slice(0, str.length - 13);
+
+        str += "<u>" + this.engine.musicalKey + "</u>";
+
+        this.engine.storyData.Locations[key].Body = str;
+        
+        super.create(key);
     }
 }
 
