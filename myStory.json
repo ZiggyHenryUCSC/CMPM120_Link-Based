@@ -4,7 +4,7 @@
     "InitialLocation": "Living",
     "Locations": {
         "Living": {
-            "Body": "HI im living room",
+            "Body": "Well that's weird, I'm in this house all alone but I hear... sorrowful music coming from all around. Is there a whole string section in my bedroom??",
             "Choices": [
                 {
                     "Text": "Bedroom",
@@ -23,7 +23,7 @@
             ]
         },
         "Bedroom": {
-            "Body": "Beddy",
+            "Body": "These sweet strings are lulling me to sleep, the cello conforts me, beckons me to sleep.",
             "Choices": [
                 {
                     "Text": "Living Room",
@@ -36,7 +36,7 @@
             ]
         },
         "Lockout": {
-            "Body": "A note on the door reads: \"Will only open in the key of <u>E♭ Major</u>, trust me on this.\"",
+            "Body": "A note on the door reads: \"Will only open in the key of <u>E♭ Major</u>, trust me I've tried everything else.\"",
             "Choices": [
                 {
                     "Text": "Back",
@@ -45,7 +45,7 @@
             ]
         },
         "Library": {
-            "Body": "Library",
+            "Body": "This library is filled with horns!!!!! Coming from where?? A photo lies on the bookshelf to my left, and OH YES! My beloved study <3",
             "Choices": [
                 {
                     "Text": "Living Room",
@@ -62,7 +62,7 @@
             ]
         },
         "Door": {
-            "Body": "Door",
+            "Body": "No I can't leave. I have... work to do, peices to write. They need me.<br>The music takes a drastic, darker turn. How bleak. Oh well.",
             "Choices": [
                 {
                     "Text": "Living Room",
@@ -72,10 +72,10 @@
             ]
         },
         "Dream": {
-            "Body": "Zzzzzzzzzzz"
+            "Body": ""
         },
         "Photo": {
-            "Body": "picture",
+            "Body": "A beautiful portrait of a lovely man. I have no idea who he could be but I'm, well, weirdly in love.<br>A violin soloist is now playing a bright, sweet melody. How pleasant.",
             "Choices": [
                 {
                     "Text": "Back",
@@ -85,7 +85,7 @@
             ]
         },
         "Study": {
-            "Body": "Studying",
+            "Body": "Ah yes, we meet again. This seems to be the only quiet room in the house<br><em>BAAAANNNG!!!!</em><br>Nope. This is a room of patient percussionists. Look, there's my piano!",
             "Choices": [
                 {
                     "Text": "Library",
